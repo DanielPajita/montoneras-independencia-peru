@@ -33,7 +33,7 @@ Se utilizan **Gemini Notebook (Google)** y **ChatGPT (OpenAI)** como herramienta
 | [02_preguntas](02_preguntas/) | Preguntas e hipótesis de investigación. |
 | [03_notas](03_notas/) | Resúmenes y fichas de lectura. |
 | [04_analisis](04_analisis/) | Análisis e interpretaciones históricas. |
-| [05_scripts](05_scripts/) | Código para el procesamiento y análisis de información. |
+| [05_codigos](05_codigos/) | Código para el procesamiento y análisis de información. |
 | [06_resultados](06_resultados/) | Tablas, gráficos y productos de investigación. |
 
 ## Autor
