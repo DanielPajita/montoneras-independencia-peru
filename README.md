@@ -23,7 +23,7 @@ La revisión documental será progresiva y selectiva, complementada con estudios
 
 El proyecto adopta el **materialismo histórico** como marco teórico de interpretación e incorpora herramientas de la cliometría y la ciencia de datos cuando la naturaleza de las fuentes lo permita.
 
-Se utilizan **NotebookLM (Google)** y **ChatGPT (OpenAI)** como herramientas de apoyo para la exploración documental, sistematización de información y desarrollo de análisis, sujetos a contrastación con las fuentes originales.
+Se utilizan **Gemini Notebook (Google)** y **ChatGPT (OpenAI)** como herramientas de apoyo para la exploración documental, sistematización de información y desarrollo de análisis, sujetos a contrastación con las fuentes originales.
 
 ## 4. Organización del repositorio
 
