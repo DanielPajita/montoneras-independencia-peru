@@ -4,14 +4,22 @@ Proyecto personal de aprendizaje e investigación sobre la participación de las
 
 ## 1. Objetivo
 
-Analizar la participación de las guerrillas y montoneras en el proceso de independencia del Perú, considerando las siguientes preguntas:
+Analizar la formación, organización, participación y transformación de las guerrillas y montoneras durante la independencia del Perú, considerando sus condiciones materiales, relaciones sociales, intereses, contradicciones y vínculos con los procesos económicos y políticos de la época.
 
-- ¿Quiénes integraban las guerrillas y montoneras?
-- ¿Cuáles eran sus formas de organización?
-- ¿Qué condiciones económicas y sociales influyeron en su participación?
-- ¿Qué intereses y contradicciones existían entre los distintos actores?
-- ¿Cómo se relacionaron con los ejércitos patriotas y realistas?
-- ¿Qué papel desempeñaron en el proceso de independencia?
+Las preguntas generales que orientan la investigación se organizan en las siguientes dimensiones:
+
+- **Histórica y conceptual:** ¿Qué eran las guerrillas y montoneras, cómo surgieron y cómo se transformaron durante la independencia del Perú?
+- **Social:** ¿Quiénes integraban las guerrillas y montoneras y qué condiciones sociales e intereses influyeron en su participación?
+- **Económica:** ¿Cuáles fueron las bases materiales y económicas que permitieron sostener la organización y movilización de las guerrillas y montoneras?
+- **Relaciones de clase:** ¿Qué relaciones, intereses y contradicciones existieron entre los distintos sectores sociales involucrados en las guerrillas y montoneras?
+- **Política:** ¿Cómo se relacionaron las movilizaciones locales con los proyectos políticos patriotas y realistas?
+- **Militar y organizacional:** ¿Cuáles fueron sus formas de organización, reclutamiento y articulación con los ejércitos regulares?
+- **Cultural e ideológica:** ¿Qué papel desempeñaron la religión, las identidades y los discursos políticos en la movilización de la población?
+- **Territorial:** ¿Cómo condicionaron las características económicas, sociales y geográficas de los territorios la formación y actuación de estas organizaciones?
+- **Consecuencias económicas y sociales:** ¿Qué cambios y continuidades experimentaron las poblaciones y actividades productivas de los territorios involucrados?
+- **Independencia y formación del Estado:** ¿Qué papel desempeñaron las guerrillas y montoneras en el proceso de independencia y en la formación del Estado republicano?
+
+Estas preguntas constituyen líneas generales de investigación que podrán desarrollarse mediante preguntas específicas, según la disponibilidad de evidencia documental.
 
 ## 2. Fuentes documentales
 
