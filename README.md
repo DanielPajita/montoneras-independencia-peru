@@ -29,9 +29,9 @@ No se plantea necesariamente una lectura completa de todos los volúmenes. La re
 
 También se incorporarán estudios historiográficos y otras fuentes que permitan ampliar o contrastar la información.
 
-## 3. Metodología y uso de inteligencia artificial
+## 3. Enfoque teórico, metodológico y uso de inteligencia artificial
 
-El trabajo consiste en revisar y organizar información documental, elaborar resúmenes, formular preguntas y desarrollar interpretaciones históricas.
+La investigación adopta el materialismo histórico como marco teórico de interpretación e integra herramientas de la cliometría y la ciencia de datos para el procesamiento y análisis de fuentes históricas, la construcción de bases de datos y la aplicación de métodos cuantitativos al estudio de los procesos económicos, sociales y políticos.
 
 Utilizo **Gemini Notebook** para apoyar la exploración y síntesis de documentos, y **ChatGPT (OpenAI)** para organizar ideas, discutir preguntas, apoyar la redacción y desarrollar herramientas de análisis.
 
